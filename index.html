@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>打包進度</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>打包進度</h1>
+  <div class="hdr-r"><span id="upd">—</span><button id="menu" class="ghost" title="設定">⚙</button></div>
+</header>
+<main id="app"></main>
+<dialog id="dlg">
+  <p>要更換或清除 token、或手動加入 repo 嗎？</p>
+  <form method="dialog" class="col">
+    <button value="tok" class="btn">更換 token</button>
+    <button value="add" class="btn">手動加入 repo（owner/name）</button>
+    <button value="clear" class="btn danger">登出（清除 token 與快取）</button>
+    <button value="x" class="btn ghost2">關閉</button>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

@@ -2,8 +2,8 @@
 
 ## 狀態
 - 規劃完成，使用者已確認方案（2026-12-11）。
-- 尚未開始實作：等使用者建好 `mrhaibaoseal-lang/build-monitor`（公開 repo）與唯讀 token。
-- 下一步：用 **Sonnet** 開新工作串，掛上 `build-monitor` repo 實作。
+- 2026-12-11 已實作完成：index.html／app.js／style.css／mock.js／robots.txt，假資料（`?mock=running|stuck|failed|idle`）截圖驗過。
+- 下一步：使用者開 GitHub Pages（Settings → Pages → main / root）、貼 token，實際觸發一次打包對照。
 
 ## 目標（使用者原話）
 「做一個網頁之類的去查看打包進度 讓我知道現在在幹嘛 還要多久 不然我每次都會一直問打包進度 編譯進度」
